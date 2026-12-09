@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Privacy Policy for Phone Health Checker (Phone Doctor), a device diagnostic application by Northloop Tech.">
+  <meta name="robots" content="index,follow">
+  <title>Privacy Policy | Phone Health Checker</title>
+  <style>
+    :root {
+      --green: #168653;
+      --green-dark: #106b42;
+      --green-soft: #eaf7f0;
+      --ink: #17231d;
+      --muted: #617168;
+      --line: #e3ebe6;
+      --surface: #ffffff;
+      --background: #f5f8f6;
+      --shadow: 0 12px 35px rgba(22, 55, 38, .07);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--ink);
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      line-height: 1.7;
+    }
+    a { color: var(--green-dark); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    a:hover { color: var(--green); }
+    .hero {
+      background: linear-gradient(135deg, #0f6b43, #1a9a62);
+      color: white;
+      padding: 58px 20px 78px;
+    }
+    .hero-inner, .layout { width: min(1080px, calc(100% - 36px)); margin: 0 auto; }
+    .eyebrow {
+      display: inline-block;
+      padding: 6px 12px;
+      border: 1px solid rgba(255,255,255,.3);
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+    h1 { margin: 18px 0 8px; font-size: clamp(32px, 5vw, 48px); line-height: 1.12; letter-spacing: -.035em; }
+    .hero p { max-width: 720px; margin: 12px 0 0; color: rgba(255,255,255,.9); font-size: 17px; }
+    .updated { margin-top: 22px !important; font-size: 14px !important; color: rgba(255,255,255,.8) !important; }
+    .layout {
+      display: grid;
+      grid-template-columns: 245px minmax(0, 1fr);
+      gap: 26px;
+      align-items: start;
+      margin-top: -34px;
+      margin-bottom: 56px;
+    }
+    nav, main {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      box-shadow: var(--shadow);
+    }
+    nav { position: sticky; top: 20px; padding: 20px 16px; }
+    nav strong { display: block; padding: 0 10px 12px; font-size: 13px; color: var(--muted); text-transform: uppercase; letter-spacing: .07em; }
+    nav a {
+      display: block;
+      padding: 7px 10px;
+      border-radius: 8px;
+      color: #405148;
+      font-size: 13px;
+      line-height: 1.45;
+      text-decoration: none;
+    }
+    nav a:hover { background: var(--green-soft); color: var(--green-dark); }
+    main { padding: clamp(22px, 4vw, 44px); }
+    .intro {
+      padding: 18px 20px;
+      background: var(--green-soft);
+      border: 1px solid #d5eddf;
+      border-radius: 12px;
+      margin-bottom: 28px;
+    }
+    .intro p { margin: 0; }
+    section { padding: 23px 0; border-bottom: 1px solid var(--line); scroll-margin-top: 20px; }
+    section:first-of-type { padding-top: 0; }
+    section:last-of-type { border-bottom: 0; padding-bottom: 0; }
+    h2 { margin: 0 0 11px; font-size: 21px; line-height: 1.35; letter-spacing: -.015em; }
+    p { margin: 9px 0; color: #35443b; }
+    ul { margin: 9px 0 12px; padding-left: 23px; color: #35443b; }
+    li { margin: 5px 0; }
+    .note {
+      margin-top: 14px;
+      padding: 13px 15px;
+      background: #fff8e8;
+      border: 1px solid #f1dfb5;
+      border-radius: 10px;
+      color: #695329;
+      font-size: 14px;
+    }
+    .contact-card {
+      margin-top: 12px;
+      padding: 18px;
+      background: #f7faf8;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+    }
+    footer { padding: 0 18px 34px; text-align: center; color: var(--muted); font-size: 13px; }
+    @media (max-width: 780px) {
+      .hero { padding: 42px 0 66px; }
+      .layout { grid-template-columns: 1fr; gap: 14px; }
+      nav { position: static; }
+      nav .nav-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px 8px; }
+      main { padding: 23px 20px; }
+    }
+    @media (max-width: 420px) {
+      .nav-links { grid-template-columns: 1fr !important; }
+      h2 { font-size: 19px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <span class="eyebrow">Northloop Tech · Legal</span>
+      <h1>Privacy Policy</h1>
+      <p>Phone Health Checker (originally known as Phone Doctor)</p>
+      <p class="updated">Last updated: December 9, 2026</p>
+    </div>
+  </header>
+
+  <div class="layout">
+    <nav aria-label="Privacy Policy contents">
+      <strong>On this page</strong>
+      <div class="nav-links">
+        <a href="#introduction">Introduction</a>
+        <a href="#information">Information accessed</a>
+        <a href="#permissions">App permissions</a>
+        <a href="#diagnostics">Diagnostic features</a>
+        <a href="#reports">Reports and sharing</a>
+        <a href="#ads">Google AdMob</a>
+        <a href="#third-parties">Third-party services</a>
+        <a href="#storage">Storage and retention</a>
+        <a href="#security">Security</a>
+        <a href="#choices">Your choices</a>
+        <a href="#children">Children's privacy</a>
+        <a href="#changes">Policy changes</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+
+    <main>
+      <div class="intro">
+        <p><strong>Your privacy matters.</strong> This policy explains what information Phone Health Checker may access, why Android permissions are used, how diagnostic information is handled, and how advertising through Google AdMob may work.</p>
+      </div>
+
+      <section id="introduction">
+        <h2>1. Introduction</h2>
+        <p>Phone Health Checker, originally developed under the name Phone Doctor, is an Android device diagnostic application developed by Northloop Tech. It helps users check supported hardware, device performance, connectivity, storage, and selected security indicators.</p>
+        <p>This Privacy Policy applies to the Phone Health Checker mobile application and describes the app's information practices. Please read it before using the application.</p>
+      </section>
+
+      <section id="information">
+        <h2>2. Information the App May Access</h2>
+        <p>Depending on the tests and features you choose to use, the app may access or calculate technical information such as:</p>
+        <ul>
+          <li>Device manufacturer, model, Android version, and software details.</li>
+          <li>CPU information, RAM usage, and memory availability.</li>
+          <li>Storage capacity and storage usage information accessible to the app.</li>
+          <li>Battery and power information, and temperature readings where supported.</li>
+          <li>Network connectivity, Wi-Fi status, and internet connection quality.</li>
+          <li>SIM or mobile network status and signal information where Android makes it available.</li>
+          <li>Hardware diagnostic measurements and test results.</li>
+          <li>Diagnostic history and reports created within the app.</li>
+        </ul>
+        <p>The exact information available depends on the Android version, device manufacturer, hardware, permissions granted, and system restrictions.</p>
+      </section>
+
+      <section id="permissions">
+        <h2>3. App Permissions</h2>
+        <p>The app requests permissions only when needed for supported functionality. You can manage or revoke permissions in Android Settings. Some tests may not work if a required permission is denied.</p>
+
+        <h3>Camera</h3>
+        <p>Camera permission is used when you choose to test the front or rear camera, including camera preview and supported camera functionality checks. The app does not use the camera for continuous background monitoring.</p>
+
+        <h3>Microphone and audio settings</h3>
+        <p>Microphone access may be used when you start a microphone diagnostic test. Audio settings access supports speaker and audio-channel checks, including left and right audio output testing. Audio is not intended to be collected for advertising.</p>
+
+        <h3>Location</h3>
+        <p>Approximate or precise location permission may be used for GPS and location hardware diagnostics when you start those tests. The app does not intend to track your continuous location in the background. If a test displays your location, it is used to demonstrate or assess the device's location functionality.</p>
+
+        <h3>Phone state and network</h3>
+        <p>Phone-state, network-state, and Wi-Fi permissions support connectivity diagnostics, including available SIM, mobile network, signal, Wi-Fi, and internet status information. Android may restrict access to some phone or subscriber information.</p>
+
+        <h3>Bluetooth and NFC</h3>
+        <p>Bluetooth and NFC capabilities may be checked to assess supported wireless hardware and connectivity. Availability and required access depend on the Android version and device.</p>
+
+        <h3>Biometric authentication</h3>
+        <p>Biometric-related Android capabilities may be used to check whether biometric hardware or authentication is available. The app does not receive or store fingerprint images or biometric templates; Android handles biometric authentication.</p>
+
+        <h3>Internet access</h3>
+        <p>Internet and network permissions support internet connectivity checks and the operation of online services such as advertising. An internet permission does not mean that all diagnostic information is automatically uploaded to our servers.</p>
+      </section>
+
+      <section id="diagnostics">
+        <h2>4. Diagnostic Features and How Information Is Used</h2>
+        <p>Technical information is used to provide the diagnostic features you request. Depending on your device, these features may include:</p>
+        <ul>
+          <li>Internet quality, Wi-Fi, mobile connectivity, SIM, and signal checks.</li>
+          <li>Battery, power, CPU, RAM, storage, and performance checks.</li>
+          <li>Front and rear camera tests, microphone tests, and left/right audio tests.</li>
+          <li>Display, touchscreen, multi-touch, and OLED display checks.</li>
+          <li>Motion sensor and GPS diagnostics.</li>
+          <li>Biometric, NFC, and Bluetooth availability checks.</li>
+          <li>Storage analysis and user-initiated cleaning features.</li>
+          <li>Temperature, gaming workload, and thermal performance checks.</li>
+          <li>Root indicators and selected device security checks.</li>
+        </ul>
+        <p>Results are intended to provide general diagnostic guidance. They are not a certification that a device is free from faults or security risks.</p>
+      </section>
+
+      <section id="reports">
+        <h2>5. Diagnostic History, Reports, and Sharing</h2>
+        <p>The app may save diagnostic history and generate reports containing device specifications, test results, performance measurements, storage information, connectivity status, and summaries of tests performed.</p>
+        <p>Reports and diagnostic history are intended to be stored locally on your device where the app's implementation supports local storage. If you choose to share or export a report, its contents will be made available to the destination or service you select. Review a report before sharing it.</p>
+      </section>
+
+      <section id="ads">
+        <h2>6. Google AdMob Advertising</h2>
+        <p>Phone Health Checker uses Google AdMob, an advertising service provided by Google, to display ads in the application.</p>
+        <p>Depending on your device, region, consent choices, and the app's advertising configuration, Google AdMob and its partners may collect or process information such as:</p>
+        <ul>
+          <li>Advertising ID or other advertising-related identifiers.</li>
+          <li>IP address.</li>
+          <li>Device information, such as device model and operating system.</li>
+          <li>App interactions and information about ad views or clicks.</li>
+          <li>Ad performance, diagnostics, and fraud-prevention information.</li>
+          <li>Approximate location that may be inferred from an IP address.</li>
+        </ul>
+        <p>This information may be used to provide, personalize or limit advertising, measure ad performance, prevent invalid activity and fraud, and maintain advertising services. Whether ads are personalized depends on applicable law, user consent, device settings, and Google's advertising controls.</p>
+        <p>Google may process information as an independent service provider under its own policies. Northloop Tech does not control all information that Google processes through AdMob.</p>
+        <p>You can review Google's information about advertising and privacy here:</p>
+        <ul>
+          <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+          <li><a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google Advertising Technologies</a></li>
+          <li><a href="https://admob.google.com/" target="_blank" rel="noopener noreferrer">Google AdMob</a></li>
+        </ul>
+        <p>Where required, the app may present a consent message to let users make advertising privacy choices. Available controls vary by country and device.</p>
+      </section>
+
+      <section id="third-parties">
+        <h2>7. Third-Party Services and Data Sharing</h2>
+        <p>The app uses Google AdMob for advertising. Third-party services may process information under their own privacy policies and terms.</p>
+        <p>We do not sell your diagnostic reports or personal information. Information may be shared when you choose to share a report, when it is processed by an integrated service such as advertising, or when disclosure is required by applicable law.</p>
+        <p>This policy should be updated if additional analytics, crash reporting, cloud storage, or other third-party SDKs are added to the app.</p>
+      </section>
+
+      <section id="storage">
+        <h2>8. Data Storage, Retention, and Deletion</h2>
+        <p>Diagnostic information and reports may be stored locally on your device to provide history and reporting features. You can delete locally stored records using available app features or Android app settings, where supported.</p>
+        <p>Uninstalling the app generally removes its locally stored app data, subject to Android backup and device behavior. Data processed by Google AdMob is handled according to Google's policies and retention practices.</p>
+        <p>The app is designed to perform device diagnostics locally wherever technically possible. This does not mean that information processed by third-party services, including AdMob, remains only on your device.</p>
+      </section>
+
+      <section id="security">
+        <h2>9. Data Security</h2>
+        <p>We aim to use reasonable measures to protect information handled by the app. However, no method of electronic storage or transmission is completely secure. Keep your device and operating system updated and use appropriate device security settings.</p>
+      </section>
+
+      <section id="choices">
+        <h2>10. Your Choices and Privacy Controls</h2>
+        <ul>
+          <li>You can grant, deny, or revoke app permissions through Android Settings.</li>
+          <li>You can choose whether to run individual diagnostic tests.</li>
+          <li>You can review reports before sharing them.</li>
+          <li>Depending on your device and region, you may be able to reset or delete your advertising ID or manage ad privacy settings.</li>
+          <li>Where required, you can use the consent choices presented in the app to manage applicable advertising preferences.</li>
+        </ul>
+        <p>Revoking a permission may prevent the related diagnostic feature from working.</p>
+      </section>
+
+      <section id="children">
+        <h2>11. Children's Privacy</h2>
+        <p>Phone Health Checker is a general device diagnostic utility and is not specifically designed to collect personal information from children. We do not knowingly collect personal information from children through the app. Advertising configuration and content must also comply with applicable age-related and children's privacy requirements.</p>
+      </section>
+
+      <section id="changes">
+        <h2>12. Changes to This Privacy Policy</h2>
+        <p>We may update this Privacy Policy when app features, permissions, advertising services, or legal requirements change. The updated policy will be published on this page, and the “Last updated” date will be revised.</p>
+      </section>
+
+      <section id="contact">
+        <h2>13. Contact Us</h2>
+        <p>If you have questions or concerns about this Privacy Policy or the app's privacy practices, contact the developer:</p>
+        <div class="contact-card">
+          <p><strong>App:</strong> Phone Health Checker</p>
+          <p><strong>Original/Internal Name:</strong> Phone Doctor</p>
+          <p><strong>Developer:</strong> Northloop Tech</p>
+          <p><strong>Email:</strong> <a href="mailto:zulfiqar.alihunzai05@gmail.com">zulfiqar.alihunzai05@gmail.com</a></p>
+        </div>
+        <div class="note">
+          Before publishing, replace the placeholder email above with the real support email address used for this app. Also verify that this policy accurately describes every SDK, permission, and data flow in the released app.
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer>
+    © 2026 Northloop Tech. All rights reserved.
+  </footer>
+</body>
+</html>
